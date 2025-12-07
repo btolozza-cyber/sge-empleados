@@ -1,0 +1,5 @@
+DB_PATH = "sge.db"
+JSONPLACEHOLDER_BASE = "https://jsonplaceholder.typicode.com"
+ECONOMIC_API_BASE = "https://api.ejemplo.com"
+JWT_SECRET = "Clave_personal123!"
+JWT_ALGORITHM = "HS256"
