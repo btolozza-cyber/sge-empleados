@@ -1,11 +1,15 @@
-#Como ejecutar el proyecto 
+Como ejecutar el proyecto 
 
-cmd o powershell
+1. Abrir la carpeta del proyecto con cmd o powershell
 
-.venv\Scripts\activate.bat
+2. Dentro de la carpeta, instalar y activar el .venv (entorno virtual)
+- py -m venv .venv
+- .venv\Scripts\activate.bat
 
-(Instalar requerimientos si aplica)
+3. Instalar requerimientos si aplica
+- pip install -r requirements.txt 
+- pip install pydantic 
+
+4. Ejecutar el proyecto
 
 python -m Main.main
-
-
